@@ -4,9 +4,9 @@ This repository contains Python codes to calculate receiver function (RF) and pe
 
 For more details on how to use the scripts have a look at the documentation **[here](https://rfmpy.readthedocs.io)**.
 
+Click [here](https://github.com/kemichai/rfmpy/wiki/Installation) for installation instructions.
 
 ***
 
 Please note that for different applications, the scripts will need to be modified.
 
-[How to install rfmpy](affsfas)
