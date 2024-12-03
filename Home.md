@@ -6,3 +6,4 @@ For more details on how to use the scripts have a look at the documentation **[h
 
 Please note that for different applications, the scripts will need to be modified.
 
+[installation]
